@@ -1,5 +1,4 @@
 import {
-  Gamepad2,
   Globe,
   ShieldCheck,
   Sparkles,
