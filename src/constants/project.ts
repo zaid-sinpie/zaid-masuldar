@@ -1,12 +1,11 @@
 import {
   Gamepad2,
   Globe,
-  // Monitor,
-  // SearchCode,
   ShieldCheck,
   Sparkles,
   Wifi,
   type LucideIcon,
+  Box,
 } from "lucide-react";
 
 type Project = {
@@ -40,22 +39,6 @@ export const projects: Project[] = [
     ],
     featured: true,
   },
-  // {
-  //   number: "02",
-  //   title: "Password Vault",
-  //   description:
-  //     "A secure browser extension for managing credentials with OAuth 2.0 authentication, PKCE authorization flows and automatic token lifecycle handling.",
-  //   category: "Security",
-  //   type: "Chrome Extension",
-  //   icon: LockKeyhole,
-  //   technologies: [
-  //     "React",
-  //     "Chrome Extensions",
-  //     "OAuth 2.0",
-  //     "PKCE",
-  //     "REST APIs",
-  //   ],
-  // },
   {
     number: "02",
     title: "Rent a Friend",
@@ -91,16 +74,6 @@ export const projects: Project[] = [
     ],
     github: "https://github.com/zaid-sinpie/OtakuTab",
   },
-  // {
-  //   number: "03",
-  //   title: "Security Scanner",
-  //   description:
-  //     "A developer-focused security scanning application that integrates Semgrep to analyze source code and surface potential security issues through a web interface.",
-  //   category: "Developer Tools",
-  //   type: "Security Platform",
-  //   icon: SearchCode,
-  //   technologies: ["React", "Node.js", "Semgrep", "REST APIs", "Docker"],
-  // },
   {
     number: "04",
     title: "ESP32 Wi-Fi Repeater",
@@ -112,26 +85,30 @@ export const projects: Project[] = [
     technologies: ["ESP32", "Arduino", "C++", "Wi-Fi", "Embedded Systems"],
     github: "https://github.com/zaid-sinpie/wifi_repeater_esp32",
   },
-
   {
     number: "05",
-    title: "Hunt",
+    title: "Nexus Shoes",
     description:
-      "A browser-based 3D hunting game built with React and Three.js, featuring interactive gameplay and immersive 3D environments.",
-    category: "Game Development",
-    type: "Web Game",
-    icon: Gamepad2,
+      "A 3D web-based shoe configurator that allows users to customize and visualize shoes in real-time.",
+    category: "Product Visualization",
+    type: "Web Application",
+    icon: Box,
     technologies: [
-      "React",
+      "React 19",
       "TypeScript",
       "Three.js",
       "React Three Fiber",
-      "Rapier Physics",
+      "React Three Drei",
+      "GSAP",
+      "Motion",
+      "Lenis",
       "Vite",
+      "Tailwind CSS 4",
+      "Lucide React",
     ],
     featured: true,
-    github: "https://github.com/zaid-sinpie/huntingGame",
-    live: "https://z-hunt.netlify.app/"
+    github: "https://github.com/zaid-sinpie/nexusShoe",
+    live: "https://nexusshoe.netlify.app/",
   },
 ];
 
